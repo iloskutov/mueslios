@@ -1,0 +1,23 @@
+# GitHub Pages builds this site with Jekyll (no local tools needed).
+# For a project site the URL is https://iloskutov.github.io/<repository>:
+# 'baseurl' must be "/<repository>". For a site of its own domain or the
+# repository 'iloskutov.github.io', set baseurl to "".
+
+title: MüesliOS
+description: >-
+  A phone OS on Genode, on the Google Pixel 7: progress notes.
+author: Ivan Loskutov
+url: "https://iloskutov.github.io"
+baseurl: "/mueslios"
+
+theme: minima
+plugins:
+  - jekyll-feed
+
+github_username: iloskutov
+
+header_pages:
+  - about.md
+
+exclude:
+  - README.md
